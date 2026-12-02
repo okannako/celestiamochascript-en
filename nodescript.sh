@@ -16,7 +16,7 @@ echo -e "\e[0m"
 sleep 5
 
 CHAIN_ID="mocha-5"
-APP_VERSION="v11.0.0-mocha"
+APP_VERSION="v11.0.1-mocha"
 NODE_VERSION="v0.36.0-mocha"
 GO_VERSION="1.26.10"
 CORE_IP="rpc-mocha.pops.one"
@@ -193,7 +193,7 @@ sudo mv fibre /usr/local/bin/
 rm fibre_Linux_x86_64.tar.gz checksums.txt
 fibre version && sleep 3
 
-sudo tee <<EOF >/dev/null /etc/systemd/system/fibre.service
+sudo tee <<EOF >/dev/null /etc/systemd/system/fibre-mocha5.service
 [Unit]
 Description=Celestia Fibre server
 After=network-online.target celestia-appd.service
@@ -209,12 +209,12 @@ WantedBy=multi-user.target
 EOF
 
 sudo systemctl daemon-reload
-sudo systemctl enable fibre
-sudo systemctl start fibre
+sudo systemctl enable fibre-mocha5
+sudo systemctl start fibre-mocha5
 
 echo -e '\e[36mIMPORTANT: Port 7980 must be reachable from the internet (sudo ufw allow 7980/tcp). Never expose ports 9090 and 26669. Once Fibre is running, run the script again and choose "Register Fibre Address On-Chain".\e[39m'
 sleep 7
-sudo journalctl -u fibre -f
+sudo journalctl -u fibre-mocha5 -f
 
 break
 ;;
