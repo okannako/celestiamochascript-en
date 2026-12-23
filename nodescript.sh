@@ -16,7 +16,7 @@ echo -e "\e[0m"
 sleep 5
 
 CHAIN_ID="mocha-5"
-APP_VERSION="v11.0.1-mocha"
+APP_VERSION="v11.0.3-mocha"
 NODE_VERSION="v0.36.2-mocha"
 GO_VERSION="1.26.10"
 CORE_IP="rpc-mocha.pops.one"
