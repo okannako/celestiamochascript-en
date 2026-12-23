@@ -18,7 +18,7 @@ sleep 5
 CHAIN_ID="mocha-5"
 APP_VERSION="v11.0.3-mocha"
 NODE_VERSION="v0.36.2-mocha"
-GO_VERSION="1.26.10"
+GO_VERSION="1.26.12"
 CORE_IP="rpc-mocha.pops.one"
 CORE_PORT="9090"
 
